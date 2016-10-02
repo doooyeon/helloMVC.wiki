@@ -5,7 +5,7 @@
 
    *  Home.java   
      : index에서 전달받은 action에 따라 loginForm과 registerForm을 보여줌   
-
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
 *  loginForm.jsp   
   : 사용자의 login page로 사용자가 입력한 id와 password를 doLogin에 전달
    *  DoLogin.java   
