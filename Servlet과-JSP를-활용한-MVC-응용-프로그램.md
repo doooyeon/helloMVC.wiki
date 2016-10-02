@@ -1,9 +1,9 @@
 #helloMVC
-Model
+**Model**
 * Customer.java
 * CustomerService.java
 
-View
+**View**
 * loginForm.jsp
 * loginSuccess.jsp
 * loginFail.jsp
@@ -11,7 +11,7 @@ View
 * registerSuccess.jsp
 * registerFail.jsp
 
-Controller
+**Controller**
 * index.java
 * Home.java
 * DoLogin.java
