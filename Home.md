@@ -14,7 +14,7 @@
       *  loginSuccess.jsp   
         : 사용자가 입력한 id와 password가 customers의 정보와 일치할 때 보여지는 page 　　　　　　　　　　　　　　　　　　　　　index page가 링크를 통해 바로 연결됨
       *  loginFail.jsp   
-        : 사용자가 입력한 id와 password가 customers의 정보와 일치하지 않을 때 보여지는 page
+        : 사용자가 입력한 id와 password가 customers의 정보와 일치하지 않을 때 보여지는 page　　　　　　　　　　　　　　　　　　　　　　　　　　　
 　　　　　　　　　　　　　　　　　　　index, login, register page가 링크를 통해 바로 연결됨
 
 *  registerForm.jsp   
