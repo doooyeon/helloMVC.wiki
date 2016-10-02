@@ -1,8 +1,28 @@
 #helloMVC
+Model
+* Customer.java
+* CustomerService.java
 
+View
+* loginForm.jsp
+* loginSuccess.jsp
+* loginFail.jsp
+* registerForm.jsp
+* registerSuccess.jsp
+* registerFail.jsp
+
+Controller
+* index.java
+* Home.java
+* DoLogin.java
+* DoRegister   
+　　　　　　　　　  
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
 *  index.jsp   
-  : helloMVC를 실행시켰을 때 첫 page로 사용자가 누른 링크에 따라 action(login or register)을 Home에 전달
 
+  : helloMVC를 실행시켰을 때 첫 page로 사용자가 누른 링크에 따라 action(login or register)을 Home에 전달
+  
    *  Home.java   
      : index에서 전달받은 action에 따라 loginForm과 registerForm을 보여줌   
 　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
