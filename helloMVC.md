@@ -12,9 +12,9 @@
      : loginForm에서 전달받은 id와 password를 CustomerService의 login메소드 리턴값에 따라 loginSuccess와 loginFail을 보여줌
 
       *  loginSuccess.jsp   
-        : 사용자가 입력한 id와 password가 customers의 정보와 일치할 때 보여지는 page
+        : 사용자가 입력한 id와 password가 customers의 정보와 일치할 때 보여지는 page 　　　　　　　　　　　　　　　　　　　　　index page가 링크를 통해 바로 연결됨
       *  loginFail.jsp   
-        : 사용자가 입력한 id와 password가 customers의 정보와 일치하지 않을 때 보여지는 page
+        : 사용자가 입력한 id와 password가 customers의 정보와 일치하지 않을 때 보여지는 page　　　　　　　　　　　　　　　　　　　index, login, register page가 링크를 통해 바로 연결됨
 
 *  registerForm.jsp   
   : 사용자의 register page로 사용자가 입력한 정보(id, password, name, gender, email)를 doRegister에 전달
@@ -22,9 +22,10 @@
      : registerForm에서 전달받은 사용자의 정보를 CustomerService의 findCustomoer메소드 리턴값에 따라 registerSuccess와 registerFail을 보여줌
 
       *  registerSuccess.jsp  
-        : 사용자가 입력한 정보 중 id가 customers에 존재하지 않을 때 보여지는 회원가입 성공 page
+        : 사용자가 입력한 정보 중 id가 customers에 존재하지 않을 때 보여지는 회원가입 성공 page　　　　　　　　　　　　　　　　index, login page가 링크를 통해 바로 연결됨
       *  registerFail.jsp   
-        : 사용자가 입력한 정보 중 id가 customers에 이미 존재하는 id일 때 보여지는 page
+        : 사용자가 입력한 정보 중 id가 customers에 이미 존재하는 id일 때 보여지는 page　　　　　　　　　　　　　　　　　　　　index, register page가 링크를 통해 바로 연결됨
+
 
 *  Customer.java  
   : 사용자의 정보(id, password, name, gender, email)를 담고 있는 class
