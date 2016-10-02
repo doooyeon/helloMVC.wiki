@@ -17,8 +17,9 @@
 * DoLogin.java
 * DoRegister   
 　　　　　　　　　  
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
+
+***
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
 *  index.jsp   
 
   : helloMVC를 실행시켰을 때 첫 page로 사용자가 누른 링크에 따라 action(login or register)을 Home에 전달
