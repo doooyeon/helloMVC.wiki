@@ -15,7 +15,7 @@
         : 사용자가 입력한 id와 password가 customers의 정보와 일치할 때 보여지는 page　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　index page가 링크를 통해 바로 연결됨
       *  loginFail.jsp   
         : 사용자가 입력한 id와 password가 customers의 정보와 일치하지 않을 때 보여지는 page　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　index, login, register page가 링크를 통해 바로 연결됨
-
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
 *  registerForm.jsp   
   : 사용자의 register page로 사용자가 입력한 정보(id, password, name, gender, email)를 doRegister에 전달
    *  DoRegister.java   
@@ -26,8 +26,9 @@
       *  registerFail.jsp   
         : 사용자가 입력한 정보 중 id가 customers에 이미 존재하는 id일 때 보여지는 page　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　index, register page가 링크를 통해 바로 연결됨
 
-
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
 *  Customer.java  
   : 사용자의 정보(id, password, name, gender, email)를 담고 있는 class
+
 *  CustomerService.java  
   : key가 Customer의 id이고 value가 Customer 객체인 HashMap으로 Customer를 관리하는 class　　　　　　　　　　　　　　　addCustomer() 메소드로 가입한 사용자를 추가　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　findCustomer() 메소드로 존재하는 사용자를 찾음　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　login() 메소드로 사용자가 입력한 id와 password가 일치하는지 확인
